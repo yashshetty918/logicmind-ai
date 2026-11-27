@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    color-scheme: dark;
+  }
+
+  body {
+    background-color: #060913;
+    color: #f1f5f9;
+    font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+    overflow-x: hidden;
+  }
+}
+
+/* Custom sleek dark scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0b1120;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #334155;
+}
+
+/* Presentation / Smart TV Mode scaling */
+.presentation-mode {
+  font-size: 1.15rem;
+}
+
+.presentation-mode .tv-text-lg {
+  font-size: 1.35rem;
+  line-height: 1.85rem;
+}
+
+.presentation-mode .tv-text-base {
+  font-size: 1.15rem;
+  line-height: 1.7rem;
+}
+
+.presentation-mode .tv-mono {
+  font-size: 1.2rem;
+}
+
+@media (min-width: 1536px) {
+  .presentation-mode {
+    font-size: 1.25rem;
+  }
+}

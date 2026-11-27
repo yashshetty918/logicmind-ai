@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Redirecting to LOGICMIND AI...</title>
+    <script>
+      // Redirect unknown subpaths cleanly back to the root hash-routed SPA
+      (function () {
+        var segments = window.location.pathname.split('/').filter(Boolean);
+        var base = segments.length > 0 ? '/' + segments[0] + '/' : '/';
+        window.location.replace(base + '#/dashboard');
+      })();
+    </script>
+  </head>
+  <body style="background:#060913;color:#f1f5f9;font-family:sans-serif;padding:2rem;">
+    <p>Redirecting to LOGICMIND AI...</p>
+  </body>
+</html>
