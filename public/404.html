@@ -4,11 +4,10 @@
     <meta charset="UTF-8" />
     <title>Redirecting to LOGICMIND AI...</title>
     <script>
-      // Redirect unknown subpaths cleanly back to the root hash-routed SPA
       (function () {
         var segments = window.location.pathname.split('/').filter(Boolean);
         var base = segments.length > 0 ? '/' + segments[0] + '/' : '/';
-        window.location.replace(base + '#/dashboard');
+        window.location.replace(base + '#/workspace');
       })();
     </script>
   </head>

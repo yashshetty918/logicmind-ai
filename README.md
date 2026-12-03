@@ -47,9 +47,7 @@ logicmind-ai/
 │   │   ├── Navbar.jsx
 │   │   ├── PremiseInput.jsx
 │   │   ├── PremiseList.jsx
-│   │   ├── ReasoningGraph.jsx
-│   │   ├── Sidebar.jsx
-│   │   └── StatisticsCards.jsx
+│   │   └── ReasoningGraph.jsx
 │   ├── engine/
 │   │   ├── compulsoryTests.js
 │   │   ├── inferenceEngine.js
@@ -59,7 +57,6 @@ logicmind-ai/
 │   │   └── validator.js
 │   ├── pages/
 │   │   ├── About.jsx
-│   │   ├── Dashboard.jsx
 │   │   ├── History.jsx
 │   │   ├── InferenceRules.jsx
 │   │   ├── ReasoningWorkspace.jsx
